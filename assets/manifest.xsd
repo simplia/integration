@@ -109,6 +109,7 @@
                                         <xs:enumeration value="product:create"/>
                                         <xs:enumeration value="product:list"/>
                                         <xs:enumeration value="product:update"/>
+                                        <xs:enumeration value="product:update-attributes"/>
                                         <xs:enumeration value="product:add-image"/>
                                         <xs:enumeration value="stock-items:batch-update"/>
                                         <xs:enumeration value="stock-items:batch-update-stock-amount"/>
